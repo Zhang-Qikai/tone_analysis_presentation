@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1920" viewBox="0 0 2400 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Tone Analysis class mind map</title>
+  <desc id="desc">A monochrome XMind-style map of WordPitch and WordPitchList.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif; fill: #111; }
+      .branch { fill: none; stroke: #1D1D1D; stroke-width: 3.2; stroke-linecap: round; }
+      .root-main { fill: #FFF; font-size: 29px; font-weight: 650; }
+      .root-sub { fill: #D8D8D8; font-size: 18px; font-weight: 450; }
+      .class-main { font-size: 24px; font-weight: 680; }
+      .class-sub { font-size: 16px; font-weight: 450; fill: #4D4D4D; }
+      .category { font-size: 20px; font-weight: 620; }
+      .leaf-main { font-size: 17px; font-weight: 580; }
+      .leaf-sub { font-size: 15px; font-weight: 430; fill: #555; }
+    </style>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="2400" height="1920" fill="#FFF"/>
+
+  <!-- Project to classes -->
+  <path class="branch" d="M470 960 C535 960 515 450 580 450"/>
+  <path class="branch" d="M470 960 C535 960 515 1400 580 1400"/>
+
+  <!-- WordPitch to categories -->
+  <path class="branch" d="M940 450 C1000 450 985 185 1050 185"/>
+  <path class="branch" d="M940 450 C1000 450 985 495 1050 495"/>
+  <path class="branch" d="M940 450 C1000 450 985 755 1050 755"/>
+
+  <!-- WordPitchList to categories -->
+  <path class="branch" d="M940 1400 C1000 1400 985 1000 1050 1000"/>
+  <path class="branch" d="M940 1400 C1000 1400 985 1160 1050 1160"/>
+  <path class="branch" d="M940 1400 C1000 1400 985 1370 1050 1370"/>
+  <path class="branch" d="M940 1400 C1000 1400 985 1580 1050 1580"/>
+  <path class="branch" d="M940 1400 C1000 1400 985 1690 1050 1690"/>
+  <path class="branch" d="M940 1400 C1000 1400 985 1800 1050 1800"/>
+
+  <!-- Category to leaf branches: WordPitch attributes -->
+  <path class="branch" d="M1320 185 C1380 185 1360 60 1450 60"/>
+  <path class="branch" d="M1320 185 C1380 185 1360 110 1450 110"/>
+  <path class="branch" d="M1320 185 C1380 185 1360 160 1450 160"/>
+  <path class="branch" d="M1320 185 C1380 185 1360 210 1450 210"/>
+  <path class="branch" d="M1320 185 C1380 185 1360 260 1450 260"/>
+  <path class="branch" d="M1320 185 C1380 185 1360 310 1450 310"/>
+
+  <!-- WordPitch F0 methods -->
+  <path class="branch" d="M1320 495 C1380 495 1360 370 1450 370"/>
+  <path class="branch" d="M1320 495 C1380 495 1360 420 1450 420"/>
+  <path class="branch" d="M1320 495 C1380 495 1360 470 1450 470"/>
+  <path class="branch" d="M1320 495 C1380 495 1360 520 1450 520"/>
+  <path class="branch" d="M1320 495 C1380 495 1360 570 1450 570"/>
+  <path class="branch" d="M1320 495 C1380 495 1360 620 1450 620"/>
+
+  <!-- WordPitch display methods -->
+  <path class="branch" d="M1320 755 C1380 755 1360 680 1450 680"/>
+  <path class="branch" d="M1320 755 C1380 755 1360 730 1450 730"/>
+  <path class="branch" d="M1320 755 C1380 755 1360 780 1450 780"/>
+  <path class="branch" d="M1320 755 C1380 755 1360 830 1450 830"/>
+
+  <!-- WordPitchList attributes -->
+  <path class="branch" d="M1320 1000 C1380 1000 1360 950 1450 950"/>
+  <path class="branch" d="M1320 1000 C1380 1000 1360 1000 1450 1000"/>
+  <path class="branch" d="M1320 1000 C1380 1000 1360 1050 1450 1050"/>
+
+  <!-- WordPitchList creation -->
+  <path class="branch" d="M1320 1160 C1380 1160 1360 1110 1450 1110"/>
+  <path class="branch" d="M1320 1160 C1380 1160 1360 1160 1450 1160"/>
+  <path class="branch" d="M1320 1160 C1380 1160 1360 1210 1450 1210"/>
+
+  <!-- WordPitchList list operations -->
+  <path class="branch" d="M1320 1370 C1380 1370 1360 1270 1450 1270"/>
+  <path class="branch" d="M1320 1370 C1380 1370 1360 1320 1450 1320"/>
+  <path class="branch" d="M1320 1370 C1380 1370 1360 1370 1450 1370"/>
+  <path class="branch" d="M1320 1370 C1380 1370 1360 1420 1450 1420"/>
+  <path class="branch" d="M1320 1370 C1380 1370 1360 1470 1450 1470"/>
+
+  <!-- WordPitchList batch operations -->
+  <path class="branch" d="M1320 1580 C1380 1580 1360 1530 1450 1530"/>
+  <path class="branch" d="M1320 1580 C1380 1580 1360 1580 1450 1580"/>
+  <path class="branch" d="M1320 1580 C1380 1580 1360 1630 1450 1630"/>
+
+  <!-- WordPitchList selection -->
+  <path class="branch" d="M1320 1690 C1380 1690 1360 1690 1450 1690"/>
+
+  <!-- WordPitchList plots -->
+  <path class="branch" d="M1320 1800 C1380 1800 1360 1750 1450 1750"/>
+  <path class="branch" d="M1320 1800 C1380 1800 1360 1800 1450 1800"/>
+  <path class="branch" d="M1320 1800 C1380 1800 1360 1850 1450 1850"/>
+
+  <!-- Root -->
+  <g filter="url(#shadow)"><rect x="50" y="905" width="420" height="110" rx="10" fill="#050505"/></g>
+  <text class="root-main" x="260" y="949" text-anchor="middle">Tone Analysis</text>
+  <text class="root-sub" x="260" y="985" text-anchor="middle">Python Project</text>
+
+  <!-- Classes -->
+  <g filter="url(#shadow)">
+    <rect x="580" y="405" width="360" height="90" rx="9" fill="#D8D8D8"/>
+    <rect x="580" y="1355" width="360" height="90" rx="9" fill="#D8D8D8"/>
+  </g>
+  <circle cx="615" cy="436" r="6"/><text class="class-main" x="635" y="442">WordPitch</text>
+  <text class="class-sub" x="635" y="473">1つのtokenのPitchデータを管理</text>
+  <circle cx="615" cy="1386" r="6"/><text class="class-main" x="635" y="1392">WordPitchList</text>
+  <text class="class-sub" x="635" y="1423">複数のWordPitchをまとめて管理</text>
+
+  <!-- Categories -->
+  <g filter="url(#shadow)">
+    <rect x="1050" y="150" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="460" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="720" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="965" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="1125" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="1335" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="1545" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="1655" width="270" height="70" rx="8" fill="#E4E4E4"/>
+    <rect x="1050" y="1765" width="270" height="70" rx="8" fill="#E4E4E4"/>
+  </g>
+  <circle cx="1082" cy="185" r="5.5"/><text class="category" x="1100" y="192">属性</text>
+  <circle cx="1082" cy="495" r="5.5"/><text class="category" x="1100" y="502">F0処理</text>
+  <circle cx="1082" cy="755" r="5.5"/><text class="category" x="1100" y="762">表示・確認</text>
+  <circle cx="1082" cy="1000" r="5.5"/><text class="category" x="1100" y="1007">属性</text>
+  <circle cx="1082" cy="1160" r="5.5"/><text class="category" x="1100" y="1167">作成・複製</text>
+  <circle cx="1082" cy="1370" r="5.5"/><text class="category" x="1100" y="1377">リスト操作</text>
+  <circle cx="1082" cy="1580" r="5.5"/><text class="category" x="1100" y="1587">一括処理</text>
+  <circle cx="1082" cy="1690" r="5.5"/><text class="category" x="1100" y="1697">選択・分類</text>
+  <circle cx="1082" cy="1800" r="5.5"/><text class="category" x="1100" y="1807">描画</text>
+
+  <!-- Leaf backgrounds -->
+  <g filter="url(#shadow)" fill="#F3F3F3">
+    <rect x="1450" y="37" width="900" height="46" rx="8"/><rect x="1450" y="87" width="900" height="46" rx="8"/>
+    <rect x="1450" y="137" width="900" height="46" rx="8"/><rect x="1450" y="187" width="900" height="46" rx="8"/>
+    <rect x="1450" y="237" width="900" height="46" rx="8"/><rect x="1450" y="287" width="900" height="46" rx="8"/>
+    <rect x="1450" y="347" width="900" height="46" rx="8"/><rect x="1450" y="397" width="900" height="46" rx="8"/>
+    <rect x="1450" y="447" width="900" height="46" rx="8"/><rect x="1450" y="497" width="900" height="46" rx="8"/>
+    <rect x="1450" y="547" width="900" height="46" rx="8"/><rect x="1450" y="597" width="900" height="46" rx="8"/>
+    <rect x="1450" y="657" width="900" height="46" rx="8"/><rect x="1450" y="707" width="900" height="46" rx="8"/>
+    <rect x="1450" y="757" width="900" height="46" rx="8"/><rect x="1450" y="807" width="900" height="46" rx="8"/>
+    <rect x="1450" y="927" width="900" height="46" rx="8"/><rect x="1450" y="977" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1027" width="900" height="46" rx="8"/><rect x="1450" y="1087" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1137" width="900" height="46" rx="8"/><rect x="1450" y="1187" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1247" width="900" height="46" rx="8"/><rect x="1450" y="1297" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1347" width="900" height="46" rx="8"/><rect x="1450" y="1397" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1447" width="900" height="46" rx="8"/><rect x="1450" y="1507" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1557" width="900" height="46" rx="8"/><rect x="1450" y="1607" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1667" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1727" width="900" height="46" rx="8"/><rect x="1450" y="1777" width="900" height="46" rx="8"/>
+    <rect x="1450" y="1827" width="900" height="46" rx="8"/>
+  </g>
+
+  <!-- WordPitch attribute labels -->
+  <text class="leaf-main" x="1480" y="67">◦　name</text><text class="leaf-sub" x="1810" y="67">トークンの名前</text>
+  <text class="leaf-main" x="1480" y="117">◦　wav_path</text><text class="leaf-sub" x="1810" y="117">音声ファイルのパス</text>
+  <text class="leaf-main" x="1480" y="167">◦　data</text><text class="leaf-sub" x="1810" y="167">フレームごとのF0データ</text>
+  <text class="leaf-main" x="1480" y="217">◦　metadata</text><text class="leaf-sub" x="1810" y="217">声調・話者などの付加情報</text>
+  <text class="leaf-main" x="1480" y="267">◦　valid</text><text class="leaf-sub" x="1810" y="267">データが有効かどうか</text>
+  <text class="leaf-main" x="1480" y="317">◦　tone</text><text class="leaf-sub" x="1810" y="317">声調ラベル</text>
+
+  <!-- WordPitch F0 labels -->
+  <text class="leaf-main" x="1480" y="377">◦　extract_f0()</text><text class="leaf-sub" x="1900" y="377">wavからF0を抽出</text>
+  <text class="leaf-main" x="1480" y="427">◦　log_f0()</text><text class="leaf-sub" x="1900" y="427">F0を対数変換</text>
+  <text class="leaf-main" x="1480" y="477">◦　find_stable()</text><text class="leaf-sub" x="1900" y="477">安定したF0区間を自動検出</text>
+  <text class="leaf-main" x="1480" y="527">◦　set_stable_f0_range()</text><text class="leaf-sub" x="1900" y="527">安定区間を手動指定</text>
+  <text class="leaf-main" x="1480" y="577">◦　edit_stable_f0_interactive()</text><text class="leaf-sub" x="1900" y="577">安定区間を対話的に編集</text>
+  <text class="leaf-main" x="1480" y="627">◦　t_normalize()</text><text class="leaf-sub" x="1900" y="627">0〜5の範囲に正規化</text>
+
+  <!-- WordPitch display labels -->
+  <text class="leaf-main" x="1480" y="687">◦　plot()</text><text class="leaf-sub" x="1900" y="687">F0曲線を描画</text>
+  <text class="leaf-main" x="1480" y="737">◦　plot_raw_f0_interactive()</text><text class="leaf-sub" x="1900" y="737">Raw F0を対話的に表示</text>
+  <text class="leaf-main" x="1480" y="787">◦　plot_trim_f0_interactive()</text><text class="leaf-sub" x="1900" y="787">トリミング範囲を対話的に確認</text>
+  <text class="leaf-main" x="1480" y="837">◦　play()</text><text class="leaf-sub" x="1900" y="837">音声を再生</text>
+
+  <!-- WordPitchList attribute labels -->
+  <text class="leaf-main" x="1480" y="957">◦　words</text><text class="leaf-sub" x="1810" y="957">WordPitchのリスト</text>
+  <text class="leaf-main" x="1480" y="1007">◦　name</text><text class="leaf-sub" x="1810" y="1007">リストの名前</text>
+  <text class="leaf-main" x="1480" y="1057">◦　metadata</text><text class="leaf-sub" x="1810" y="1057">データ全体の付加情報</text>
+
+  <!-- WordPitchList creation labels -->
+  <text class="leaf-main" x="1480" y="1117">◦　from_wav_folder()</text><text class="leaf-sub" x="1900" y="1117">フォルダ内のwavを一括読み込み</text>
+  <text class="leaf-main" x="1480" y="1167">◦　save()</text><text class="leaf-sub" x="1900" y="1167">分析結果を保存</text>
+  <text class="leaf-main" x="1480" y="1217">◦　load()</text><text class="leaf-sub" x="1900" y="1217">保存済みデータを読み込む</text>
+
+  <!-- WordPitchList list labels -->
+  <text class="leaf-main" x="1480" y="1277">◦　add()</text><text class="leaf-sub" x="1900" y="1277">WordPitchを追加</text>
+  <text class="leaf-main" x="1480" y="1327">◦　remove()</text><text class="leaf-sub" x="1900" y="1327">WordPitchを削除</text>
+  <text class="leaf-main" x="1480" y="1377">◦　＋ 演算子</text><text class="leaf-sub" x="1900" y="1377">2つのWordPitchListを結合</text>
+  <text class="leaf-main" x="1480" y="1427">◦　インデックス操作</text><text class="leaf-sub" x="1900" y="1427">listのように操作できる</text>
+  <text class="leaf-main" x="1480" y="1477">◦　len()</text><text class="leaf-sub" x="1900" y="1477">WordPitchの数を取得</text>
+
+  <!-- WordPitchList batch labels -->
+  <text class="leaf-main" x="1480" y="1537">◦　log_all()</text><text class="leaf-sub" x="1900" y="1537">一括対数変換</text>
+  <text class="leaf-main" x="1480" y="1587">◦　find_stable_all()</text><text class="leaf-sub" x="1900" y="1587">安定区間を一括検出</text>
+  <text class="leaf-main" x="1480" y="1637">◦　t_normalize_all()</text><text class="leaf-sub" x="1900" y="1637">一括T正規化</text>
+
+  <!-- WordPitchList selection and plot labels -->
+  <text class="leaf-main" x="1480" y="1697">◦　filter()</text><text class="leaf-sub" x="1900" y="1697">属性条件で絞り込む</text>
+  <text class="leaf-main" x="1480" y="1757">◦　plot_all()</text><text class="leaf-sub" x="1900" y="1757">すべてのF0曲線を描画</text>
+  <text class="leaf-main" x="1480" y="1807">◦　plot_mean()</text><text class="leaf-sub" x="1900" y="1807">平均F0曲線を描画</text>
+  <text class="leaf-main" x="1480" y="1857">◦　plot_compare()</text><text class="leaf-sub" x="1900" y="1857">複数グループを比較</text>
+</svg>

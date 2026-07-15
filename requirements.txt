@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+plotly
+ipywidgets
+anywidget
+seaborn
+praat-parselmouth
+soundfile
